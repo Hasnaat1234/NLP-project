@@ -1,0 +1,5 @@
+
+
+BIRP NOTES:
+[Generated Notes]: Generate BIRP notes:
+ Patient, John Doe, 45-year-old male, Chief Complaint, Fever and Persistent Coff for 3 days. Past medical history, hypertension, no diabetes, medications, Lycinepryl 10mg daily. Plan, prescribe paracetamol, 500mg twice daily and advise rest. Follow up in 3 days.
